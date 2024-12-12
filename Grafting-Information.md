@@ -11,12 +11,12 @@ https://www.amazon.com/gp/product/B000AYIYKO
 
 This is probably the two most important things you need for grafting.
 
-## Optional things:
+## Optional things
 
-**Rubber Bands**
+**Rubber Bands**\
 https://www.amazon.com/gp/product/B000CCYVO2
 
-**Adhesive Tape**
+**Adhesive Tape**\
 https://www.amazon.com/gp/product/B0C6K22XRB
 
 ## Grafting How to Videos
