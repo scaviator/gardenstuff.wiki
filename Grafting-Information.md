@@ -16,9 +16,9 @@ For example:
 * Avocados trees a best grafted in spring and early summer, but are not picky
 
 ## How do you graft?
-There are many grafting techniques, but the simplest one is the cleft graft.\
-I like to call this the wedge graft.  You're trying to wedge the two parts (scion and rootstock) together.\
-The most import thing here is that the the cambium layer (the thin layer beneath the bark) touches between the two parts.\
+There are many grafting techniques, but the simplest one is the **cleft **graft.\
+I like to call this the **wedge **graft.  You're trying to wedge the two parts (scion and rootstock) together.\
+The most import thing here is that the the **cambium layer** (the thin layer beneath the bark) touches between the two parts.\
 It doesn't have to completely touch, but the more the better.
 
 ## Grafting Material
